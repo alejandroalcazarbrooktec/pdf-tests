@@ -1,0 +1,12 @@
+{
+    "paragraphs": [
+        {
+            "type": "text",
+            "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam nec purus nec nunc. This is an example of input text {{input}} in the middle of the lorem ipsum text."
+        },
+        {
+            "type": "text",
+            "content": "Sed ut {{input}} perspiciatis unde omnis iste {{input}} natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam nec purus nec nunc."
+        }
+    ]
+}
